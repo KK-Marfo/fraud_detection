@@ -11,7 +11,7 @@ st.set_page_config(
 st.title("🛡️ Fraud Detection System")
 
 # Load model
-model = joblib.load("model.joblib")
+model = joblib.load("model_fraud.joblib")
 
 st.success("✅ Model loaded successfully")
 
